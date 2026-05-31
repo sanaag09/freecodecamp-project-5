@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer Community Survey</title>
+</head>
+<body>
+
+  <h1 id="title">Developer Community Survey</h1>
+  <p id="description">Thank you for taking the time to help us improve our platform layout.</p>
+
+  <form id="survey-form">
+    
+    <!-- Text Input: Name -->
+    <div>
+      <label id="name-label" for="name">Name:</label>
+      <input type="text" id="name" placeholder="Enter your full name" required>
+    </div>
+
+    <!-- Email Input -->
+    <div>
+      <label id="email-label" for="email">Email:</label>
+      <input type="email" id="email" placeholder="Enter your email address" required>
+    </div>
+
+    <!-- Number Input: Age -->
+    <div>
+      <label id="number-label" for="number">Age (optional):</label>
+      <input type="number" id="number" min="10" max="99" placeholder="Enter your age">
+    </div>
+
+    <!-- Select Dropdown -->
+    <div>
+      <label for="dropdown">Which option best describes your current role?</label>
+      <select id="dropdown">
+        <option value="student">Student</option>
+        <option value="full-time">Full-Time Job</option>
+        <option value="freelance">Freelancer</option>
+        <option value="prefer-not">Prefer not to say</option>
+      </select>
+    </div>
+
+    <!-- Radio Buttons -->
+    <div>
+      <p>Would you recommend our platform to a friend?</p>
+      <label>
+        <input type="radio" name="recommend" value="definitely"> Definitely
+      </label>
+      <label>
+        <input type="radio" name="recommend" value="maybe"> Maybe
+      </label>
+      <label>
+        <input type="radio" name="recommend" value="not-sure"> Not Sure
+      </label>
+    </div>
+
+    <!-- Checkboxes -->
+    <div>
+      <p>What topics are you interested in studying next? (Check all that apply)</p>
+      <label>
+        <input type="checkbox" value="frontend"> Front-End Development
+      </label>
+      <label>
+        <input type="checkbox" value="backend"> Back-End Development
+      </label>
+      <label>
+        <input type="checkbox" value="data-science"> Data Science
+      </label>
+    </div>
+
+    <!-- Textarea -->
+    <div>
+      <label for="comments">Any comments or suggestions?</label>
+      <textarea id="comments" placeholder="Enter your feedback here..."></textarea>
+    </div>
+
+    <!-- Submit Button -->
+    <button id="submit" type="submit">Submit</button>
+
+  </form>
+
+</body>
+</html>
